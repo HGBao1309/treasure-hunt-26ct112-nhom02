@@ -29,7 +29,7 @@ def ve_ban_do(hang, cot, so_buoc, trang_thai):
     if trang_thai == "thua":
         print("Ban da thua")
     elif trang_thai == "thang":
-        print("Ban da tim duoc khong tang")
+        print("Ban da tim duoc kho bau")
 
 def choi():
     while True:  # Mỗi ván bắt đầu ở góc trên bên trái.
